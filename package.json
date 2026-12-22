@@ -1,0 +1,30 @@
+{
+  "name": "contextscout-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "ContextScout v2.0 uncertainty-aware football passing intelligence, static verified snapshot",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "verify": "node verify-snapshot.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "license": "MIT"
+}
