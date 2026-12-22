@@ -1,6 +1,6 @@
-# ContextScout v2.0 — Uncertainty-Aware Football Passing Intelligence
+# ContextScout v2.0 - Uncertainty-Aware Football Passing Intelligence
 
-Independent men's football statistical research prototype by **Muhammad Rauf** (*not affiliated with Estoril Praia SAD, KAA Gent, or any football club*).
+Independent men's football statistical research prototype by **Muhammad Rauf** 
 
 ContextScout v2.0 is a **separate public portfolio release** building on [ContextScout v1.0](https://github.com/MRTRauf/ContextScout) ([live v1.0 deployment](https://contextscout-coral.vercel.app/)). ContextScout v1.0 remains permanently preserved and unmodified.
 
